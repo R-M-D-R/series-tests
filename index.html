@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Series Tests Reference Sheet</title>
+
+  <!-- MathJax -->
+  <script id="MathJax-script" async
+    src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js">
+  </script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <header>
+    <h1>Series Tests Reference Sheet</h1>
+  </header>
+
+  <!-- TEST FOR DIVERGENCE -->
+  <section class="formula-block divergence">
+    <h2>Test for Divergence</h2>
+
+    <p>If \( \displaystyle \lim_{n\to\infty} a_n \neq 0 \) then \( \displaystyle \sum_{n=1}^{\infty} a_n
+\) diverges.</p>
+    </div>
+  </section>
+
+  <!-- INTEGRAL TEST -->
+  <section class="formula-block integral">
+    <h2>Integral Test</h2>
+
+    <p>
+      Suppose \(f(x)\) is positive, continuous, and decreasing on \( \displaystyle [1,\infty)\), and \( \displaystyle f(n)=a_n \). Then
+    </p>
+
+    <ul>
+      <li>If \( \displaystyle \int_k^{\infty} f(x)\,dx \) converges, then \( \displaystyle \sum_{n=1}^{\infty} a_n \) converges.</li>
+      <li>If \( \displaystyle \int_k^{\infty} f(x)\,dx \) diverges, then \( \displaystyle \sum_{n=1}^{\infty} a_n \) diverges.</li>
+    </ul>
+  </section>
+
+  <!-- DIRECT COMPARISON -->
+  <section class="formula-block comparison">
+    <h2>Direct Comparison Test</h2>
+
+    <p>Suppose \( \displaystyle 0 \le a_n \le b_n \) for all sufficiently large \(n\).</p>
+
+    <ul>
+      <li>If \( \displaystyle  \sum a_n \) diverges, then \( \displaystyle  \sum b_n \) diverges.</li>
+      <li>If \( \displaystyle  \sum b_n \) converges, then \( \displaystyle  \sum a_n \) converges.</li>
+    </ul>
+  </section>
+
+  <!-- LIMIT COMPARISON -->
+  <section class="formula-block limit">
+    <h2>Limit Comparison Test</h2>
+
+    <p>Suppose \(a_n > 0\) and \(b_n > 0\).</p>
+
+    <p>Define \( \displaystyle c = \lim_{n\to\infty} \frac{b_n}{a_n} \)</p>
+
+    <p>If \( 0 &lt; c &lt; \infty \) then either both series converge or both series diverge.</p> 
+  </section>
+
+  <!-- ALTERNATING SERIES -->
+  <section class="formula-block alternating">
+    <h2>Alternating Series Test</h2>
+
+    <p>Suppose we have the series \( \displaystyle \sum a_n = \sum (-1)^n b_n \) where \(b_n>0\) for all \( n > 0 \). If</p>
+    <ol>
+      <li>\( b_{n+1}\le b_n \)</li>
+      <li>\( \lim_{n\to\infty} b_n = 0 \)</li>
+    </ol>
+
+    <p>then the series converges.</p>
+  </section>
+
+  <!-- RATIO TEST -->
+  <section class="formula-block ratio">
+    <h2>Ratio Test</h2>
+
+    <p>Suppose we have the series \( \displaystyle \sum a_n \) and define \( \displaystyle L = \lim_{n\to\infty}
+      \left|
+      \frac{a_{n+1}}{a_n}
+      \right|
+      \)</p>
+	<p>Then</p>
+
+    <ul>
+      <li>if \( L &lt; 1 \) the series is absolutely convergent</li>
+      <li>if \( L > 1 \) the series is divergent</li>
+      <li>if \( L = 1\) the series is inconclusive</li>
+    </ul>
+  </section>
+
+  <!-- ROOT TEST -->
+  <section class="formula-block root">
+    <h2>Root Test</h2>
+
+    <p>Suppose we have the series \( \displaystyle \sum a_n \) and define \( \displaystyle L = \lim_{n\to\infty}
+	\sqrt[n]{|a_n|}\)</p>
+	<p>Then</p>
+
+    <ul>
+      <li>if \(L &lt; 1\) the series is absolutely convergent</li>
+      <li>if \(L > 1\) the series is divergent</li>
+      <li>if \(L = 1\) the series is inconclusive</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© Mr. Ryder – Series Tests Reference Sheet</p>
+  </footer>
+
+</body>
+</html>
